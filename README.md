@@ -1,4 +1,5 @@
 # JanKlein
-## [Jan Klein](https://janklein.news.blog/)
-### [janklein.news.blog](https://janklein.news.blog/)
+## [Jan Klein](https://git.new/JanKlein)]
+## [git.new/JanKlein](https://git.new/JanKlein)
+### [janklein.news.blog](https://janklein.news.blog)
 Jan Klein
